@@ -1,0 +1,6 @@
+{
+  "name": "UmmahFind",
+  "description": "Canadian Muslim community information and resource discovery platform for public benefits, free support programs, prayer spaces, halal businesses, and community services.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
